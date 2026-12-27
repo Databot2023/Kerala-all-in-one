@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Kerala One Malayalam Language View">
+  <defs>
+    <linearGradient id="ml-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d7eae5"/>
+      <stop offset="50%" stop-color="#e5f2f2"/>
+      <stop offset="100%" stop-color="#cde2df"/>
+    </linearGradient>
+    <radialGradient id="ml-forest" cx="12%" cy="10%" r="54%">
+      <stop offset="0%" stop-color="#14532d" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#166534" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#14532d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ml-falls" cx="90%" cy="14%" r="50%">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#5eead4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0e7490" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ml-mist" cx="50%" cy="72%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#d8f0ef" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ml-bl" cx="14%" cy="94%" r="44%">
+      <stop offset="0%" stop-color="#0f4c36" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#0f4c36" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ml-br" cx="88%" cy="90%" r="44%">
+      <stop offset="0%" stop-color="#0d5f68" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0d5f68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ml-ribbon" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#e0f7f6" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#99e2e0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="ml-blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="ml-shadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f3f2a" flood-opacity="0.11"/>
+    </filter>
+    <style>
+      .ml { font-family: "Noto Sans Malayalam", "Nirmala UI", "Kartika", "Plus Jakarta Sans", sans-serif; }
+      .sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace; }
+    </style>
+  </defs>
+
+  <!-- Waterfall & Forest Backdrop -->
+  <rect width="1280" height="720" fill="url(#ml-bg)"/>
+  <rect width="1280" height="720" fill="url(#ml-forest)"/>
+  <rect width="1280" height="720" fill="url(#ml-falls)"/>
+  <rect width="1280" height="720" fill="url(#ml-bl)"/>
+  <rect width="1280" height="720" fill="url(#ml-br)"/>
+
+  <g filter="url(#ml-blur)">
+    <path d="M560,-30 C595,160 520,330 570,540 L750,540 C800,330 725,160 760,-30 Z" fill="url(#ml-ribbon)"/>
+    <path d="M-40,740 L-40,420 C120,380 230,470 390,460 C520,450 580,580 740,620 L740,740 Z" fill="#14532d" fill-opacity="0.28"/>
+    <path d="M1320,740 L1320,450 C1150,410 1030,495 880,480 C760,470 700,595 560,640 L560,740 Z" fill="#0d5f68" fill-opacity="0.25"/>
+  </g>
+  <rect width="1280" height="720" fill="url(#ml-mist)"/>
+
+  <!-- Header Bar -->
+  <g filter="url(#ml-shadow)">
+    <rect x="0" y="0" width="1280" height="68" fill="#f4f9f8" fill-opacity="0.80"/>
+  </g>
+  <line x1="0" y1="68" x2="1280" y2="68" stroke="#14532d" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="64" y="42" class="ml" font-size="21" font-weight="700" fill="#13251f">കേരള വൺ</text>
+  <g class="ml" font-size="13.5" font-weight="500" fill="#3a524a">
+    <text x="415" y="40" fill="#14532d" font-weight="600">വിഭാഗങ്ങൾ</text>
+    <text x="524" y="40">ചെക്ക്‌ലിസ്റ്റ്</text>
+    <text x="642" y="40">സേവ് (6)</text>
+    <text x="742" y="40">ഹെൽപ്പ്‌ലൈൻ</text>
+  </g>
+  <rect x="1102" y="16" width="114" height="36" rx="8" fill="#14532d"/>
+  <text x="1159" y="39" text-anchor="middle" class="ml" font-size="13" font-weight="600" fill="#fbf9f5">തിരയുക</text>
+
+  <!-- Sub-header row -->
+  <text x="64" y="114" class="ml" font-size="12.5" font-weight="500" fill="#29433b">സ്വതന്ത്ര ഡയറക്ടറി · ലോഗിൻ / OTP ചോദിക്കുന്നില്ല</text>
+  <rect x="1056" y="92" width="160" height="36" rx="9" fill="#e2eeeb" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.7"/>
+  <rect x="1060" y="96" width="80" height="28" rx="7" fill="#ffffff"/>
+  <text x="1100" y="114" text-anchor="middle" class="ml" font-size="12" font-weight="700" fill="#14532d">മലയാളം</text>
+  <text x="1178" y="114" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#3a524a">English</text>
+
+  <!-- Hero Title & Search -->
+  <text x="64" y="176" class="ml" font-size="38" font-weight="700" fill="#13251f">ഏത് സേവനമാണ് വേണ്ടത്?</text>
+  <text x="64" y="208" class="ml" font-size="15" fill="#364d46">ഒരു വിഭാഗം തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ താഴെ തിരയുക.</text>
+
+  <g filter="url(#ml-shadow)">
+    <rect x="64" y="232" width="660" height="50" rx="12" fill="#ffffff" fill-opacity="0.86" stroke="#14532d" stroke-opacity="0.20"/>
+  </g>
+  <text x="90" y="263" class="ml" font-size="14" fill="#5e736d">⌕   ഇ-ഡിസ്ട്രിക്റ്റ്, ആധാർ, റേഷൻ, KSEB, പാസ്പോർട്ട്…</text>
+
+  <!-- 3x3 Bilingual Frosted Category Buttons -->
+  <!-- Row 1 -->
+  <g filter="url(#ml-shadow)">
+    <rect x="64" y="316" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+    <rect x="456" y="316" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+    <rect x="848" y="316" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+  </g>
+
+  <rect x="84" y="339" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="108" y="369" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">01</text>
+  <text x="148" y="358" class="ml" font-size="16" font-weight="700" fill="#13251f">സർട്ടിഫിക്കറ്റ് &amp; തദ്ദേശം</text>
+  <text x="148" y="381" class="sans" font-size="12" fill="#475d56">Certificates &amp; Local Body · <tspan class="mono">4</tspan></text>
+  <text x="408" y="369" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <rect x="476" y="339" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="500" y="369" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">02</text>
+  <text x="540" y="358" class="ml" font-size="16" font-weight="700" fill="#13251f">തിരിച്ചറിയൽ രേഖകൾ</text>
+  <text x="540" y="381" class="sans" font-size="12" fill="#475d56">Identity Documents · <tspan class="mono">3</tspan></text>
+  <text x="800" y="369" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <rect x="868" y="339" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="892" y="369" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">03</text>
+  <text x="932" y="358" class="ml" font-size="16" font-weight="700" fill="#13251f">തൊഴിലും പരീക്ഷകളും</text>
+  <text x="932" y="381" class="sans" font-size="12" fill="#475d56">Jobs &amp; Exams · <tspan class="mono">4</tspan></text>
+  <text x="1192" y="369" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <!-- Row 2 -->
+  <g filter="url(#ml-shadow)">
+    <rect x="64" y="428" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+    <rect x="456" y="428" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+    <rect x="848" y="428" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+  </g>
+
+  <rect x="84" y="451" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="108" y="481" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">04</text>
+  <text x="148" y="470" class="ml" font-size="16" font-weight="700" fill="#13251f">റേഷൻ &amp; ഭക്ഷ്യസുരക്ഷ</text>
+  <text x="148" y="493" class="sans" font-size="12" fill="#475d56">Ration &amp; Food · <tspan class="mono">2</tspan></text>
+  <text x="408" y="481" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <rect x="476" y="451" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="500" y="481" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">05</text>
+  <text x="540" y="470" class="ml" font-size="16" font-weight="700" fill="#13251f">ഭൂമി &amp; റവന്യൂ</text>
+  <text x="540" y="493" class="sans" font-size="12" fill="#475d56">Land &amp; Revenue · <tspan class="mono">4</tspan></text>
+  <text x="800" y="481" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <rect x="868" y="451" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="892" y="481" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">06</text>
+  <text x="932" y="470" class="ml" font-size="16" font-weight="700" fill="#13251f">ഗതാഗതം &amp; പാസ്പോർട്ട്</text>
+  <text x="932" y="493" class="sans" font-size="12" fill="#475d56">Transport &amp; Passport · <tspan class="mono">4</tspan></text>
+  <text x="1192" y="481" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <!-- Row 3 -->
+  <g filter="url(#ml-shadow)">
+    <rect x="64" y="540" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+    <rect x="456" y="540" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+    <rect x="848" y="540" width="368" height="94" rx="14" fill="#ffffff" fill-opacity="0.80" stroke="#ffffff" stroke-opacity="0.94"/>
+  </g>
+
+  <rect x="84" y="563" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="108" y="593" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">07</text>
+  <text x="148" y="582" class="ml" font-size="16" font-weight="700" fill="#13251f">വിദ്യാഭ്യാസം &amp; രേഖകൾ</text>
+  <text x="148" y="605" class="sans" font-size="12" fill="#475d56">Education &amp; Docs · <tspan class="mono">5</tspan></text>
+  <text x="408" y="593" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <rect x="476" y="563" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="500" y="593" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">08</text>
+  <text x="540" y="582" class="ml" font-size="16" font-weight="700" fill="#13251f">ബില്ലുകൾ &amp; പേയ്‌മെന്റ്</text>
+  <text x="540" y="605" class="sans" font-size="12" fill="#475d56">Utilities &amp; Payments · <tspan class="mono">4</tspan></text>
+  <text x="800" y="593" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <rect x="868" y="563" width="48" height="48" rx="10" fill="#e2f0eb"/>
+  <text x="892" y="593" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#14532d">09</text>
+  <text x="932" y="582" class="ml" font-size="16" font-weight="700" fill="#13251f">പെൻഷൻ, PF &amp; തൊഴിൽ</text>
+  <text x="932" y="605" class="sans" font-size="12" fill="#475d56">Pension, PF &amp; Labour · <tspan class="mono">4</tspan></text>
+  <text x="1192" y="593" class="sans" font-size="18" fill="#6b807a">›</text>
+
+  <!-- Subtle bottom metadata line -->
+  <text x="64" y="676" class="ml" font-size="12.5" font-weight="500" fill="#2f4941">52 പോർട്ടലുകൾ · 13 വിഭാഗങ്ങൾ · 9 ഹെൽപ്പ്‌ലൈനുകൾ · പരിശോധിച്ചത് 2026-12-27</text>
+</svg>
